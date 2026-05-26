@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <!-- base bg -->
+  <rect width="800" height="450" fill="#0b0d10"/>
+
+  <!-- top header bar -->
+  <rect width="800" height="48" fill="#12161b"/>
+  <rect y="48" width="800" height="1" fill="#1e2630"/>
+
+  <!-- header: icon + title -->
+  <rect x="16" y="16" width="16" height="16" rx="4" fill="rgba(245,158,11,0.2)"/>
+  <rect x="18" y="18" width="12" height="12" rx="2" fill="#f59e0b" opacity="0.6"/>
+  <rect x="42" y="19" width="110" height="8" rx="2" fill="#f7fafc" opacity="0.9"/>
+
+  <!-- header: status pill + date -->
+  <rect x="550" y="18" width="10" height="10" rx="5" fill="#22c55e"/>
+  <rect x="568" y="19" width="90" height="8" rx="2" fill="#4a5568"/>
+  <rect x="680" y="17" width="100" height="14" rx="4" fill="#1e252d"/>
+  <rect x="690" y="20" width="80" height="8" rx="2" fill="#6f7c8b"/>
+
+  <!-- workflow pipeline -->
+  <!-- stage labels -->
+  <rect x="40" y="66" width="130" height="80" rx="6" fill="#171d24" stroke="rgba(245,158,11,0.4)" stroke-width="1"/>
+  <rect x="40" y="66" width="130" height="8" rx="6" fill="#f59e0b" opacity="0.12"/>
+  <rect x="56" y="80" width="70" height="6" rx="2" fill="#f59e0b" opacity="0.9"/>
+  <rect x="56" y="94" width="50" height="16" rx="3" fill="rgba(245,158,11,0.15)"/>
+  <rect x="62" y="99" width="38" height="6" rx="2" fill="#f59e0b"/>
+  <rect x="56" y="118" width="80" height="5" rx="2" fill="#4a5568"/>
+  <rect x="56" y="130" width="60" height="5" rx="2" fill="#4a5568"/>
+
+  <!-- arrow 1 -->
+  <rect x="178" y="102" width="36" height="2" rx="1" fill="#1e2630"/>
+  <polygon points="208,98 218,104 208,110" fill="#1e2630"/>
+
+  <!-- stage 2 -->
+  <rect x="222" y="66" width="130" height="80" rx="6" fill="#171d24" stroke="rgba(56,189,248,0.4)" stroke-width="1"/>
+  <rect x="222" y="66" width="130" height="8" rx="6" fill="#38bdf8" opacity="0.12"/>
+  <rect x="238" y="80" width="60" height="6" rx="2" fill="#38bdf8" opacity="0.9"/>
+  <rect x="238" y="94" width="50" height="16" rx="3" fill="rgba(56,189,248,0.15)"/>
+  <rect x="244" y="99" width="38" height="6" rx="2" fill="#38bdf8"/>
+  <rect x="238" y="118" width="76" height="5" rx="2" fill="#4a5568"/>
+  <rect x="238" y="130" width="55" height="5" rx="2" fill="#4a5568"/>
+
+  <!-- arrow 2 -->
+  <rect x="360" y="102" width="36" height="2" rx="1" fill="#1e2630"/>
+  <polygon points="390,98 400,104 390,110" fill="#1e2630"/>
+
+  <!-- stage 3 -->
+  <rect x="404" y="66" width="130" height="80" rx="6" fill="#171d24" stroke="rgba(34,197,94,0.4)" stroke-width="1"/>
+  <rect x="404" y="66" width="130" height="8" rx="6" fill="#22c55e" opacity="0.12"/>
+  <rect x="420" y="80" width="56" height="6" rx="2" fill="#22c55e" opacity="0.9"/>
+  <rect x="420" y="94" width="50" height="16" rx="3" fill="rgba(34,197,94,0.15)"/>
+  <rect x="426" y="99" width="38" height="6" rx="2" fill="#22c55e"/>
+  <rect x="420" y="118" width="72" height="5" rx="2" fill="#4a5568"/>
+  <rect x="420" y="130" width="52" height="5" rx="2" fill="#4a5568"/>
+
+  <!-- arrow 3 -->
+  <rect x="542" y="102" width="36" height="2" rx="1" fill="#1e2630"/>
+  <polygon points="572,98 582,104 572,110" fill="#1e2630"/>
+
+  <!-- stage 4 -->
+  <rect x="586" y="66" width="178" height="80" rx="6" fill="#171d24" stroke="rgba(34,197,94,0.55)" stroke-width="1.5"/>
+  <rect x="586" y="66" width="178" height="8" rx="6" fill="#22c55e" opacity="0.18"/>
+  <rect x="602" y="80" width="64" height="6" rx="2" fill="#22c55e"/>
+  <rect x="602" y="94" width="50" height="16" rx="3" fill="rgba(34,197,94,0.2)"/>
+  <rect x="608" y="99" width="38" height="6" rx="2" fill="#22c55e"/>
+  <rect x="602" y="118" width="86" height="5" rx="2" fill="#4a5568"/>
+  <rect x="602" y="130" width="66" height="5" rx="2" fill="#4a5568"/>
+  <!-- check badge -->
+  <circle cx="742" cy="106" r="14" fill="rgba(34,197,94,0.15)"/>
+  <path d="M734 106 l5 5 l10-10" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- stats row -->
+  <!-- stat 1 -->
+  <rect x="40" y="166" width="222" height="60" rx="6" fill="#171d24" stroke="#1e2630" stroke-width="1"/>
+  <rect x="56" y="178" width="70" height="5" rx="2" fill="#6f7c8b"/>
+  <rect x="56" y="190" width="44" height="12" rx="2" fill="#f7fafc" opacity="0.95"/>
+  <rect x="56" y="210" width="60" height="5" rx="2" fill="rgba(34,197,94,0.55)"/>
+
+  <!-- stat 2 -->
+  <rect x="275" y="166" width="222" height="60" rx="6" fill="#171d24" stroke="#1e2630" stroke-width="1"/>
+  <rect x="291" y="178" width="60" height="5" rx="2" fill="#6f7c8b"/>
+  <rect x="291" y="190" width="54" height="12" rx="2" fill="#f7fafc" opacity="0.95"/>
+  <rect x="291" y="210" width="72" height="5" rx="2" fill="rgba(245,158,11,0.55)"/>
+
+  <!-- stat 3 -->
+  <rect x="510" y="166" width="254" height="60" rx="6" fill="#171d24" stroke="#1e2630" stroke-width="1"/>
+  <rect x="526" y="178" width="90" height="5" rx="2" fill="#6f7c8b"/>
+  <rect x="526" y="190" width="38" height="12" rx="2" fill="#f7fafc" opacity="0.95"/>
+  <rect x="526" y="210" width="58" height="5" rx="2" fill="rgba(251,113,133,0.55)"/>
+
+  <!-- document queue (left bottom) -->
+  <rect x="40" y="245" width="360" height="192" rx="6" fill="#171d24" stroke="#1e2630" stroke-width="1"/>
+  <rect x="40" y="245" width="360" height="36" rx="6" fill="#1e252d"/>
+  <rect x="40" y="273" width="360" height="8" fill="#1e252d"/>
+  <rect x="56" y="259" width="80" height="6" rx="2" fill="#f7fafc" opacity="0.8"/>
+
+  <!-- queue header cols -->
+  <rect x="56" y="296" width="50" height="5" rx="2" fill="#6f7c8b"/>
+  <rect x="180" y="296" width="44" height="5" rx="2" fill="#6f7c8b"/>
+  <rect x="290" y="296" width="34" height="5" rx="2" fill="#6f7c8b"/>
+
+  <!-- queue row 1 -->
+  <rect x="56" y="318" width="80" height="6" rx="2" fill="#f0f4f8" opacity="0.85"/>
+  <rect x="56" y="330" width="54" height="5" rx="2" fill="#4a5568"/>
+  <rect x="180" y="321" width="65" height="5" rx="2" fill="#a8b3c1"/>
+  <rect x="290" y="316" width="64" height="18" rx="9" fill="rgba(34,197,94,0.14)"/>
+  <rect x="300" y="321" width="44" height="8" rx="2" fill="#22c55e" opacity="0.8"/>
+  <rect x="40" y="344" width="360" height="1" fill="#1e2630"/>
+
+  <!-- queue row 2 -->
+  <rect x="56" y="358" width="90" height="6" rx="2" fill="#f0f4f8" opacity="0.85"/>
+  <rect x="56" y="370" width="60" height="5" rx="2" fill="#4a5568"/>
+  <rect x="180" y="361" width="58" height="5" rx="2" fill="#a8b3c1"/>
+  <rect x="290" y="356" width="64" height="18" rx="9" fill="rgba(56,189,248,0.14)"/>
+  <rect x="300" y="361" width="44" height="8" rx="2" fill="#38bdf8" opacity="0.8"/>
+  <rect x="40" y="384" width="360" height="1" fill="#1e2630"/>
+
+  <!-- queue row 3 (fades) -->
+  <rect x="56" y="398" width="72" height="6" rx="2" fill="#f0f4f8" opacity="0.4"/>
+  <rect x="56" y="410" width="48" height="5" rx="2" fill="#2d3748"/>
+  <rect x="180" y="401" width="52" height="5" rx="2" fill="#2d3748"/>
+  <rect x="290" y="396" width="64" height="18" rx="9" fill="rgba(245,158,11,0.07)"/>
+
+  <!-- weekly bar chart (right bottom) -->
+  <rect x="416" y="245" width="348" height="192" rx="6" fill="#171d24" stroke="#1e2630" stroke-width="1"/>
+  <rect x="416" y="245" width="348" height="36" rx="6" fill="#1e252d"/>
+  <rect x="416" y="273" width="348" height="8" fill="#1e252d"/>
+  <rect x="432" y="259" width="110" height="6" rx="2" fill="#f7fafc" opacity="0.8"/>
+
+  <!-- chart grid -->
+  <rect x="432" y="320" width="316" height="1" fill="#1e2630"/>
+  <rect x="432" y="350" width="316" height="1" fill="#1e2630"/>
+  <rect x="432" y="380" width="316" height="1" fill="#1e2630"/>
+  <rect x="432" y="410" width="316" height="1" fill="#1e2630"/>
+
+  <!-- y labels -->
+  <rect x="432" y="317" width="14" height="4" rx="1" fill="#4a5568"/>
+  <rect x="432" y="347" width="16" height="4" rx="1" fill="#4a5568"/>
+  <rect x="432" y="377" width="12" height="4" rx="1" fill="#4a5568"/>
+
+  <!-- bars: Mon-Sat -->
+  <rect x="462" y="360" width="28" height="50" rx="3" fill="#f59e0b" opacity="0.3"/>
+  <rect x="502" y="340" width="28" height="70" rx="3" fill="#f59e0b" opacity="0.45"/>
+  <rect x="542" y="345" width="28" height="65" rx="3" fill="#f59e0b" opacity="0.4"/>
+  <rect x="582" y="310" width="28" height="100" rx="3" fill="#f59e0b" opacity="0.6"/>
+  <rect x="622" y="295" width="28" height="115" rx="3" fill="#f59e0b" opacity="0.8"/>
+  <rect x="662" y="305" width="28" height="105" rx="3" fill="#f59e0b"/>
+  <rect x="702" y="330" width="28" height="80" rx="3" fill="#f59e0b" opacity="0.5"/>
+
+  <!-- x labels -->
+  <rect x="462" y="420" width="28" height="5" rx="1" fill="#4a5568"/>
+  <rect x="502" y="420" width="28" height="5" rx="1" fill="#4a5568"/>
+  <rect x="542" y="420" width="28" height="5" rx="1" fill="#4a5568"/>
+  <rect x="582" y="420" width="28" height="5" rx="1" fill="#4a5568"/>
+  <rect x="622" y="420" width="28" height="5" rx="1" fill="#f59e0b" opacity="0.7"/>
+  <rect x="662" y="420" width="28" height="5" rx="1" fill="#f59e0b" opacity="0.7"/>
+  <rect x="702" y="420" width="28" height="5" rx="1" fill="#4a5568"/>
+
+  <!-- bottom fade on queue -->
+  <rect x="40" y="400" width="360" height="38" fill="url(#fade3)"/>
+  <defs>
+    <linearGradient id="fade3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b0d10" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b0d10" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+</svg>
